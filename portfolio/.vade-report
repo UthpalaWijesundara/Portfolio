@@ -1,0 +1,49 @@
+# Vercel Web Analytics Installation Report
+
+## Summary
+Successfully installed and configured Vercel Web Analytics for this React/Vite portfolio project.
+
+## Changes Made
+
+### 1. Package Installation
+- **Added**: `@vercel/analytics` v2.0.1 to dependencies
+- **Package Manager**: npm (package-lock.json updated)
+
+### 2. Code Modifications
+
+#### Modified: `src/App.jsx`
+- Added import statement: `import { Analytics } from '@vercel/analytics/react'`
+- Added `<Analytics />` component at the bottom of the JSX return, just before the closing fragment
+- The Analytics component is now included in the main App component and will track page views
+
+### 3. Files Changed
+- `package.json` - Added @vercel/analytics dependency
+- `package-lock.json` - Updated with new dependency and its transitive dependencies
+- `src/App.jsx` - Added Analytics import and component
+
+## Implementation Details
+
+The implementation follows the official Vercel Analytics documentation (fetched on Dec 25, 2026):
+- Used the React-specific import: `@vercel/analytics/react`
+- Placed the `<Analytics />` component in the root App component
+- This is a plain React implementation, which tracks page views but doesn't have automatic route detection (as noted in the docs)
+
+## Verification
+
+✅ **Build Test**: Successfully built the project with `npm run build`
+- Build completed in 5.08s without errors
+- Output bundle size: 226.50 kB (71.04 kB gzipped)
+
+✅ **Linter**: Ran `npm run lint`
+- No new linting errors introduced
+- Pre-existing linting errors in other components are unrelated to this change
+
+## Deployment Notes
+
+Once deployed to Vercel:
+- Analytics will automatically start tracking page views
+- You can view analytics data in your Vercel dashboard
+- A Fetch/XHR request to `/<unique-path>/view` should appear in browser Network tab when visiting pages
+
+## Framework
+React with Vite (vite v6.2.3)

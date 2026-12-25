@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.1.2",
+    "@vercel/analytics": "^2.0.1",
     "aos": "^2.3.4",
     "dom": "^0.0.3",
     "framer-motion": "^12.6.2",
